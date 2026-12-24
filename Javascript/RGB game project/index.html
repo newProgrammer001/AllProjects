@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="status-bar">
+            <div class="player-stats">
+                <h3>Player Stats</h3>
+                <p>Health: <span id="player-health">100</span></p>
+                <p>Strength: <span id="player-strength">10</span></p>
+                <p>XP: <span id="player-xp">0</span></p>
+                <p>Gold: <span id="player-gold">0</span></p>
+            </div>
+            <div class="enemy-stats">
+                <h3>Enemy Stats</h3>
+                <p>Health: <span id="enemy-health">100</span></p>
+                <p>Strength: <span id="enemy-strength">10</span></p>
+                <p>XP: <span id="enemy-xp">0</span></p>
+                <p>Gold: <span id="enemy-gold">0</span></p>
+            </div>
+        </div>
+
+        <div class="actions">
+            <h3>Actions</h3>
+            <button id="attack-monster">Attack Monster</button>
+            <button id="attack-boss">Attack Boss</button>
+            <button id="evade-monster">Evade Monster</button>
+            <button id="evade-boss">Evade Boss</button>
+            <button id="run">Run</button>
+        </div>
+
+        <div class="game-controls">
+            <h3>Game Controls</h3>
+            <button id="win-game">Win Game</button>
+            <button id="lose">Lose</button>
+            <button id="restart">Restart</button>
+            <button id="reset">Reset</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
